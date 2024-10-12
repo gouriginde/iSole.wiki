@@ -1,6 +1,3 @@
-Here’s the documentation in Markdown format:
-
-```markdown
 # I-Sole Application Documentation
 
 ## Table of Contents
@@ -81,4 +78,3 @@ I-Sole/
    ```
 
 2. The frontend will be available at `http://localhost:3000`. Open this URL in your web browser to access the application.
-```
